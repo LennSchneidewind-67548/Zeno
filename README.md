@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/header-dark.png">
+  <img alt="Zeno" src="docs/assets/header-light.png">
+</picture>
+
 # Zeno
 
 **An ADHD-friendly task app that breaks big tasks into a shape you can actually start.**
@@ -144,4 +149,4 @@ doesn't immediately become a data leak.
 
 ## License
 
-Personal project, no license granted. Ask if you'd like to use any of it.
+MIT. See [LICENSE](LICENSE).
